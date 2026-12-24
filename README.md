@@ -2,7 +2,7 @@
 
 A PyTorch pipeline that classifies X-ray crops into five fracture types (comminuted, greenstick, oblique, spiral, transverse) or healthy bone. It covers dataset construction, a duplicate-leakage audit, transfer learning, cross-validated ensembling, label-noise cleaning and evaluation with confidence intervals.
 
-This was a team project. It is a research prototype and is not for clinical use.
+This is a research prototype and is not for clinical use.
 
 ## Results
 
@@ -18,13 +18,13 @@ The test set has 955 crops from 59 independent pictures, after removing every pi
 
 The final model puts the true class in its top two answers 90.9% of the time, and it classified all 155 healthy test crops correctly.
 
-The final model scores 1.6 points below the fine-tuned Swin-T, a difference that is not statistically significant (95% CI -9.4 to +5.5). We chose the final model on out-of-fold accuracy over 6,143 crops before reading its test score, and did not switch afterwards, because that would have turned the test set into a selection set.
+The final model scores 1.6 points below the fine-tuned Swin-T, a difference that is not statistically significant (95% CI -9.4 to +5.5). The final model was chosen on out-of-fold accuracy over 6,143 crops before its test score was read. It was not switched afterwards, because that would have turned the test set into a selection set.
 
 ![Accuracy of each model on the cleaned test set](reports/figures/m6/accuracy_progression.png)
 
-## What we did
+## Approach
 
-**Found and removed data leakage.** The public dataset looks large (4,872 files), but it comes from 483 uploads copied up to 38 times. Some copies were renamed, mirrored or re-cropped and sat in both training and test. An audit using ResNet-50 retrieval over 8 orientations, followed by SIFT and RANSAC verification, found 20 leaking picture groups. Removing their 296 test crops lowered our earlier model from 52.5% to 48.7%, a fairer estimate of its accuracy.
+**Found and removed data leakage.** The public dataset looks large (4,872 files), but it comes from 483 uploads copied up to 38 times. Some copies were renamed, mirrored or re-cropped and sat in both training and test. An audit using ResNet-50 retrieval over 8 orientations, followed by SIFT and RANSAC verification, found 20 leaking picture groups. Removing their 296 test crops lowered an earlier model from 52.5% to 48.7%, a fairer estimate of its accuracy.
 
 **Compared architectures under one protocol.** Seven pretrained backbones were fine-tuned with the same split, budget and stopping rule. The best one raised test accuracy by 23 points over the baseline (p < 0.001).
 

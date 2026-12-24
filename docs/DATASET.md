@@ -13,7 +13,7 @@ The Roboflow page does not document the hospitals, devices or annotators. Many f
 
 1. Download version 1 of the Roboflow dataset in YOLOv8 format and save it as `data/raw/roboflow.zip`.
 2. Run `python src/setup_data.py`. It unpacks the images and copies `data/processed/manifest.csv` next to them.
-3. The crops are rendered on first use from the rectangles in the manifest, so the split and the geometry match ours.
+3. The crops are rendered on first use from the rectangles in the manifest, so the split and the geometry match the original experiments.
 
 The FracAtlas check needs its own crops. `notebooks/00_crop_generation.ipynb` downloads FracAtlas and writes them.
 
