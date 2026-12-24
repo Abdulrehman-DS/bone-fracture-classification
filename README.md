@@ -7,10 +7,6 @@ A deep learning model that looks at a cropped X-ray image and answers two questi
 
 **Tools:** Python, PyTorch, timm, scikit-learn, OpenCV
 
-![X-ray crops and the regions the model focused on](reports/figures/m6_v2/gradcam_v2_correct.png)
-
-*Correct predictions. The coloured areas show where one of the five models focused.*
-
 ## Results
 
 Tested on 955 images that were kept out of training:
@@ -22,6 +18,10 @@ Tested on 955 images that were kept out of training:
 | Is the right class in the top two guesses? | **90.9%** |
 
 A small network trained from scratch, used as the starting point, reached 43.6% on the six classes.
+
+![One correctly classified X-ray crop per class, with the regions the model focused on](docs/examples.png)
+
+*One correct prediction per class. Warm colours show where one of the five models focused.*
 
 ## How it works
 
