@@ -1,0 +1,65 @@
+{
+  "classes": [
+    "comminuted",
+    "greenstick",
+    "oblique",
+    "spiral",
+    "transverse",
+    "no_fracture"
+  ],
+  "class_to_idx": {
+    "comminuted": 0,
+    "greenstick": 1,
+    "oblique": 2,
+    "spiral": 3,
+    "transverse": 4,
+    "no_fracture": 5
+  },
+  "img_size": 224,
+  "channels": 1,
+  "train_mean": 0.51754,
+  "train_std": 0.30184,
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "class_weights": {
+    "comminuted": 0.8238,
+    "greenstick": 1.0356,
+    "oblique": 1.0044,
+    "spiral": 1.1531,
+    "transverse": 1.0093,
+    "no_fracture": 1.0343
+  },
+  "train_counts": {
+    "comminuted": 1012,
+    "greenstick": 805,
+    "oblique": 830,
+    "spiral": 723,
+    "transverse": 826,
+    "no_fracture": 806
+  },
+  "settings": {
+    "crop_margin": 0.2,
+    "min_crop_px": 32,
+    "normal_per_image": 2,
+    "normal_safety": 0.25,
+    "min_bone_fraction": 0.25,
+    "min_edge_density": 0.003,
+    "split_trials": 30,
+    "normal_target": "median",
+    "split": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "seed": 42
+  },
+  "shortcut_audit_auc": 0.736
+}

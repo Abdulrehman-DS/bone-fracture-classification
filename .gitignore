@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv*/
+.env
+
+# dataset and caches (see docs/DATASET.md)
+data/raw/
+data/extracted/
+data/cache/
+work/
+
+# weights: distributed as GitHub release assets
+*.pt
+*.pth
+*.keras
+
+# generated locally; these figures reproduce source radiographs
+reports/figures/m2/examples_per_class.png
+reports/figures/m3/leakage_examples.png
+reports/figures/m3/augmentation_*.png
+reports/figures/m3/mixup_cutmix.png
+reports/figures/m3/clahe_preview.png
+reports/figures/m3/sample_crops.png
+reports/figures/m4/baseline_errors.png
+reports/figures/m4/baseline_samples.png
+reports/figures/m6/final_errors.png
+reports/figures/m6/final_samples.png
+reports/figures/m6/gradcam_*.png
+reports/figures/m6_v2/final_v2_samples.png

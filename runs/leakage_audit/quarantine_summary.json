@@ -1,0 +1,64 @@
+{
+  "min_inliers": 20,
+  "topk": 8,
+  "scale_range": [
+    0.4,
+    2.5
+  ],
+  "min_spread_px": 25.0,
+  "confirmed_pairs": {
+    "val-train": 164,
+    "test-train": 343,
+    "test-val": 20
+  },
+  "quarantined_groups": 20,
+  "test_groups_duplicated_in_val": 1,
+  "quarantined_crops": {
+    "test": 296,
+    "val": 148
+  },
+  "quarantined_crops_by_class": {
+    "test": {
+      "comminuted": 67,
+      "greenstick": 28,
+      "no_fracture": 60,
+      "oblique": 26,
+      "spiral": 80,
+      "transverse": 35
+    },
+    "val": {
+      "comminuted": 94,
+      "greenstick": 28,
+      "no_fracture": 23,
+      "oblique": 0,
+      "spiral": 0,
+      "transverse": 3
+    }
+  },
+  "clean_counts": {
+    "test": {
+      "comminuted": 209,
+      "greenstick": 160,
+      "no_fracture": 155,
+      "oblique": 138,
+      "spiral": 124,
+      "transverse": 169
+    },
+    "train": {
+      "comminuted": 1012,
+      "greenstick": 805,
+      "no_fracture": 806,
+      "oblique": 830,
+      "spiral": 723,
+      "transverse": 826
+    },
+    "val": {
+      "comminuted": 161,
+      "greenstick": 231,
+      "no_fracture": 162,
+      "oblique": 212,
+      "spiral": 96,
+      "transverse": 131
+    }
+  }
+}

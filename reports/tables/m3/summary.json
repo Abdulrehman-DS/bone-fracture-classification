@@ -1,0 +1,120 @@
+{
+  "n_crops": 7394,
+  "n_source_radiographs": 4798,
+  "n_groups": 446,
+  "largest_group_crops": 165,
+  "groups_per_split": {
+    "train": 315,
+    "val": 61,
+    "test": 70
+  },
+  "radiographs_per_split": {
+    "train": 3293,
+    "val": 684,
+    "test": 821
+  },
+  "originals_per_split": {
+    "train": 336,
+    "val": 65,
+    "test": 82
+  },
+  "split_share_full": {
+    "train": 0.6764944549634839,
+    "val": 0.15431430889910738,
+    "test": 0.16919123613740872
+  },
+  "quarantined": {
+    "min_inliers": 20,
+    "topk": 8,
+    "scale_range": [
+      0.4,
+      2.5
+    ],
+    "min_spread_px": 25.0,
+    "confirmed_pairs": {
+      "val-train": 164,
+      "test-train": 343,
+      "test-val": 20
+    },
+    "quarantined_groups": 20,
+    "test_groups_duplicated_in_val": 1,
+    "quarantined_crops": {
+      "test": 296,
+      "val": 148
+    },
+    "quarantined_crops_by_class": {
+      "test": {
+        "comminuted": 67,
+        "greenstick": 28,
+        "no_fracture": 60,
+        "oblique": 26,
+        "spiral": 80,
+        "transverse": 35
+      },
+      "val": {
+        "comminuted": 94,
+        "greenstick": 28,
+        "no_fracture": 23,
+        "oblique": 0,
+        "spiral": 0,
+        "transverse": 3
+      }
+    },
+    "clean_counts": {
+      "test": {
+        "comminuted": 209,
+        "greenstick": 160,
+        "no_fracture": 155,
+        "oblique": 138,
+        "spiral": 124,
+        "transverse": 169
+      },
+      "train": {
+        "comminuted": 1012,
+        "greenstick": 805,
+        "no_fracture": 806,
+        "oblique": 830,
+        "spiral": 723,
+        "transverse": 826
+      },
+      "val": {
+        "comminuted": 161,
+        "greenstick": 231,
+        "no_fracture": 162,
+        "oblique": 212,
+        "spiral": 96,
+        "transverse": 131
+      }
+    }
+  },
+  "shortcut_auc_all": 0.7402496235648066,
+  "shortcut_auc_std": 0.014372344513153702,
+  "shortcut_single": {
+    "side": 0.7010394492691943,
+    "scale": 0.7020097441523261,
+    "crop_mean": 0.5674449264695646,
+    "crop_std": 0.526689844186001,
+    "bright_frac": 0.5397954866907182
+  },
+  "train_mean": 0.51754,
+  "train_std": 0.30184,
+  "class_weights": {
+    "comminuted": 0.8238,
+    "greenstick": 1.0356,
+    "oblique": 1.0044,
+    "spiral": 1.1531,
+    "transverse": 1.0093,
+    "no_fracture": 1.0343
+  },
+  "crops_side_median": {
+    "comminuted": 305.0,
+    "greenstick": 197.0,
+    "oblique": 213.5,
+    "spiral": 318.0,
+    "transverse": 183.0,
+    "no_fracture": 179.0
+  },
+  "share_crops_upscaled": 0.48931566134703813,
+  "fracture_side_median": 244.0,
+  "normal_side_median": 179.0
+}

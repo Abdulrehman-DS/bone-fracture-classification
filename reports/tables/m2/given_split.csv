@@ -1,0 +1,4 @@
+split,files,share_%
+train,4732,97.13
+valid,75,1.54
+test,65,1.33

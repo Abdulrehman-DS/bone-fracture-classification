@@ -1,0 +1,53 @@
+{
+  "frozen_at": "2026-11-28T04:22:53",
+  "final": "m6_final_v2",
+  "protocol": "Second test read-out. Chosen on out-of-fold predictions only, frozen before the test split is read.",
+  "oof": {
+    "families": [
+      "convnext_t_cl"
+    ],
+    "oof_accuracy": 0.8038417711216018,
+    "oof_macro_f1": 0.7970043636723968,
+    "oof_nll": 0.6693773628398781,
+    "oof_top2": 0.8966303109230018,
+    "oof_stage1_acc": 0.9622334364317109,
+    "vs_v1_final": {
+      "diff": 0.03418525150577889,
+      "ci95": [
+        0.014548140341656428,
+        0.054811948042951725
+      ],
+      "p_two_sided": 0.0004
+    }
+  },
+  "models": {
+    "m6_final": {
+      "label": "CV ensemble (ConvNeXt-T, 5 models, TTA x8)",
+      "milestone": "M6",
+      "runs": [
+        "m6_cv_convnext_t_f0",
+        "m6_cv_convnext_t_f1",
+        "m6_cv_convnext_t_f2",
+        "m6_cv_convnext_t_f3",
+        "m6_cv_convnext_t_f4"
+      ],
+      "tta": 8,
+      "reason": "highest out-of-fold accuracy among CV configurations (0.7697)",
+      "short": "Final M6\nCV ensemble"
+    },
+    "m6_final_v2": {
+      "label": "CV ensemble (ConvNeXt-T, label-cleaned (CL), 5 models, TTA x8)",
+      "milestone": "M6 v2",
+      "runs": [
+        "m6v2_cv_convnext_t_cl_f0",
+        "m6v2_cv_convnext_t_cl_f1",
+        "m6v2_cv_convnext_t_cl_f2",
+        "m6v2_cv_convnext_t_cl_f3",
+        "m6v2_cv_convnext_t_cl_f4"
+      ],
+      "tta": 8,
+      "short": "Final v2\nCV ensemble",
+      "reason": "greedy OOF ensemble selection (0.8038 OOF accuracy)"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tta": 8,
+  "trace": [
+    {
+      "members": [
+        "m5_ft_swin_t"
+      ],
+      "val_acc": 0.7552870090634441,
+      "val_f1": 0.7490821690327111
+    },
+    {
+      "members": [
+        "m5_ft_swin_t",
+        "m5_ft_convnext_t"
+      ],
+      "val_acc": 0.7824773413897281,
+      "val_f1": 0.7818882325958639
+    },
+    {
+      "members": [
+        "m5_ft_swin_t",
+        "m5_ft_convnext_t",
+        "m5_ft_vit_s_dinov2"
+      ],
+      "val_acc": 0.7875125881168177,
+      "val_f1": 0.7890725913395372
+    }
+  ]
+}

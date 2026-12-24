@@ -1,0 +1,27 @@
+{
+  "n_images": 4872,
+  "n_boxes": 6678,
+  "n_original_names": 483,
+  "max_files_per_name": 38,
+  "exact_md5_duplicate_pairs": 1,
+  "n_sizes": 252,
+  "most_common_size": "640x640",
+  "most_common_size_n": 3680,
+  "all_square": true,
+  "all_gray_content": true,
+  "formats": {
+    "JPEG": 4872
+  },
+  "modes": {
+    "RGB": 4872
+  },
+  "multi_box_images": 1474,
+  "multi_class_images": 623,
+  "origin": {
+    "named by class": 4257,
+    "screenshot": 558,
+    "other": 57
+  },
+  "size_mb": 137.367317,
+  "largest_to_smallest_class_ratio": 1.5525830258302582
+}

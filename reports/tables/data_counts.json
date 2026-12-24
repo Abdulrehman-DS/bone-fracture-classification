@@ -1,0 +1,33 @@
+{
+  "crops": 7394,
+  "original_upload_names": 483,
+  "m3_duplicate_groups": 446,
+  "merged_groups": 421,
+  "splits": {
+    "train": {
+      "crops": 5002,
+      "groups": 315,
+      "clean_crops": 5002,
+      "clean_groups": 315,
+      "clean_merged_groups": 311,
+      "original_names": 336
+    },
+    "val": {
+      "crops": 1141,
+      "groups": 61,
+      "clean_crops": 993,
+      "clean_groups": 52,
+      "clean_merged_groups": 52,
+      "original_names": 65
+    },
+    "test": {
+      "crops": 1251,
+      "groups": 70,
+      "clean_crops": 955,
+      "clean_groups": 59,
+      "clean_merged_groups": 59,
+      "original_names": 82
+    }
+  },
+  "clean_test_healthy_crops": 155
+}

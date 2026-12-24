@@ -1,0 +1,8 @@
+{
+  "n_images": 4872,
+  "hash": "dHash 256-bit (17x16 greyscale, bilinear), as in notebooks/00_crop_generation.ipynb",
+  "max_bits": 20,
+  "groups": 983,
+  "files_in_groups": 2456,
+  "groups_spanning_given_splits": 12
+}

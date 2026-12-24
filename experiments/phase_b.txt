@@ -1,0 +1,11 @@
+# Phase B - Improvement 2: regularised fine-tuning recipe (224x224, same split, cleaned-val selection).
+# Recipe: strong augmentation (all 8 orientations, +-20 deg, zoom, photometric, erasing) + MixUp(0.2)/CutMix(1.0) on 50%
+# of batches + label smoothing 0.1 + EMA of weights (0.999) + stochastic depth 0.1; AdamW + warm-up + cosine; 150 epochs,
+# early-stopping patience 40.
+
+# ablation: strong augmentation only (isolates augmentation from MixUp/CutMix/LS/EMA)
+--name m5_aug_convnext_t --model convnext_tiny.fb_in22k_ft_in1k --opt adamw --lr 1e-4 --wd 0.05 --sched cosine --warmup 5 --aug strong --class-weights --epochs 150 --patience 40
+
+# full recipe
+--name m5_reg_convnext_t --model convnext_tiny.fb_in22k_ft_in1k --opt adamw --lr 1e-4 --wd 0.05 --sched cosine --warmup 5 --aug strong --mixup 0.2 --cutmix 1.0 --mix-prob 0.5 --ls 0.1 --ema 0.999 --drop-path 0.1 --class-weights --epochs 150 --patience 40
+--name m5_reg_effv2s --model tf_efficientnetv2_s.in21k_ft_in1k --opt adamw --lr 2e-4 --wd 0.05 --sched cosine --warmup 5 --aug strong --mixup 0.2 --cutmix 1.0 --mix-prob 0.5 --ls 0.1 --ema 0.999 --drop-path 0.1 --class-weights --epochs 150 --patience 40

@@ -1,0 +1,119 @@
+{
+  "families": {
+    "swin_t": {
+      "label": "Swin-T",
+      "oof_accuracy": 0.7454012697379131,
+      "oof_macro_f1": 0.7358062650040864,
+      "oof_nll": 0.8278193386931026,
+      "oof_top2": 0.87009604427804,
+      "oof_stage1_acc": 0.9526290086277064,
+      "vs_v1_final": {
+        "diff": -0.024255249877909835,
+        "ci95": [
+          -0.044706420795912874,
+          -0.0032808683070966013
+        ],
+        "p_two_sided": 0.0252
+      }
+    },
+    "convnext_t": {
+      "label": "ConvNeXt-T",
+      "oof_accuracy": 0.7696565196158229,
+      "oof_macro_f1": 0.7596288334262441,
+      "oof_nll": 0.7581863614384015,
+      "oof_top2": 0.8906071951815074,
+      "oof_stage1_acc": 0.9684193390851376,
+      "vs_v1_final": {
+        "diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_two_sided": 1.0
+      }
+    },
+    "convnext_t_cl": {
+      "label": "ConvNeXt-T, label-cleaned (CL)",
+      "oof_accuracy": 0.8038417711216018,
+      "oof_macro_f1": 0.7970043636723968,
+      "oof_nll": 0.6693773628398781,
+      "oof_top2": 0.8966303109230018,
+      "oof_stage1_acc": 0.9622334364317109,
+      "vs_v1_final": {
+        "diff": 0.03418525150577889,
+        "ci95": [
+          0.014548140341656428,
+          0.054811948042951725
+        ],
+        "p_two_sided": 0.0004
+      }
+    },
+    "convnext_t_clname": {
+      "label": "ConvNeXt-T, label-cleaned (CL + file name)",
+      "oof_accuracy": 0.7779586521243692,
+      "oof_macro_f1": 0.7674837465447117,
+      "oof_nll": 0.7510861699748369,
+      "oof_top2": 0.8904444082695752,
+      "oof_stage1_acc": 0.9614195018720495,
+      "vs_v1_final": {
+        "diff": 0.008302132508546278,
+        "ci95": [
+          -0.013318879493439104,
+          0.028270027538194416
+        ],
+        "p_two_sided": 0.4016
+      }
+    },
+    "convnext_s": {
+      "label": "ConvNeXt-S",
+      "oof_accuracy": 0.7685170112322969,
+      "oof_macro_f1": 0.7605259377484463,
+      "oof_nll": 0.7057587279220142,
+      "oof_top2": 0.9059091649031418,
+      "oof_stage1_acc": 0.9659775354061534,
+      "vs_v1_final": {
+        "diff": -0.0011395083835260555,
+        "ci95": [
+          -0.023031565156603654,
+          0.020402968008856333
+        ],
+        "p_two_sided": 0.9592
+      }
+    },
+    "convnext_t_320": {
+      "label": "ConvNeXt-T, 320 px",
+      "oof_accuracy": 0.747680286504965,
+      "oof_macro_f1": 0.7335137050081331,
+      "oof_nll": 0.7840647535423125,
+      "oof_top2": 0.8873514569428618,
+      "oof_stage1_acc": 0.9589776981930653,
+      "vs_v1_final": {
+        "diff": -0.021976233110857946,
+        "ci95": [
+          -0.04177363577320501,
+          -0.003368968636708657
+        ],
+        "p_two_sided": 0.0232
+      }
+    }
+  },
+  "protocol": "Version-2 model selection (after the first, frozen test read-out of 2026-11-27): out-of-fold (OOF) comparison of",
+  "greedy_ensemble": {
+    "families": [
+      "convnext_t_cl"
+    ],
+    "oof_accuracy": 0.8038417711216018,
+    "oof_macro_f1": 0.7970043636723968,
+    "oof_nll": 0.6693773628398781,
+    "oof_top2": 0.8966303109230018,
+    "oof_stage1_acc": 0.9622334364317109,
+    "vs_v1_final": {
+      "diff": 0.03418525150577889,
+      "ci95": [
+        0.014548140341656428,
+        0.054811948042951725
+      ],
+      "p_two_sided": 0.0004
+    }
+  }
+}

@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+val vs train done
+test vs train done
+test vs val done
+{'min_inliers': 30, 'topk': 8, 'scale_range': [0.4, 2.5], 'min_spread_px': 25.0, 'confirmed_pairs': {'val-train': 95, 'test-train': 279, 'test-val': 6}, 'quarantined_groups': 18, 'test_groups_duplicated_in_val': 1, 'quarantined_crops': {'test': 296, 'val': 130}, 'quarantined_crops_by_class': {'test': {'comminuted': 67, 'greenstick': 28, 'no_fracture': 60, 'oblique': 26, 'spiral': 80, 'transverse': 35}, 'val': {'comminuted': 78, 'greenstick': 28, 'no_fracture': 21, 'oblique': 0, 'spiral': 0, 'transverse': 3}}, 'clean_counts': {'test': {'comminuted': 209, 'greenstick': 160, 'no_fracture': 155, 'oblique': 138, 'spiral': 124, 'transverse': 169}, 'train': {'comminuted': 1012, 'greenstick': 805, 'no_fracture': 806, 'oblique': 830, 'spiral': 723, 'transverse': 826}, 'val': {'comminuted': 177, 'greenstick': 231, 'no_fracture': 164, 'oblique': 212, 'spiral': 96, 'transverse': 131}}}
+count    18608.000000
+mean         2.947227
+std         20.104377
+min          0.000000
+50%          1.000000
+90%          3.000000
+95%          4.000000
+99%         50.000000
+99.5%       93.930000
+max        491.000000
+Name: inliers, dtype: float64

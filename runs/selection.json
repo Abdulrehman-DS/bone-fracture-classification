@@ -1,0 +1,62 @@
+{
+  "frozen_at": "2026-11-27T20:33:49",
+  "final": "m6_final",
+  "oof_config": "convnext_t_tta8",
+  "protocol": "All choices use cleaned-validation or out-of-fold predictions only; final_evaluation.py reads the test split afterwards, once.",
+  "models": {
+    "m4_baseline": {
+      "label": "Baseline CNN (from scratch)",
+      "milestone": "M4",
+      "runs": [
+        "m4_baseline_cnn"
+      ],
+      "tta": 1,
+      "reason": "Milestone 4 reference model",
+      "short": "New baseline\n(150-ep protocol)"
+    },
+    "m5_imp1_frozen": {
+      "label": "ConvNeXt-T frozen + head",
+      "milestone": "M5",
+      "runs": [
+        "m5_frozen_convnext_t"
+      ],
+      "tta": 1,
+      "reason": "highest val acc among frozen backbones (0.6103)",
+      "short": "Impr. 1a\nfrozen features"
+    },
+    "m5_imp1_ft": {
+      "label": "Swin-T fine-tuned",
+      "milestone": "M5",
+      "runs": [
+        "m5_ft_swin_t"
+      ],
+      "tta": 1,
+      "reason": "highest val acc among fully fine-tuned backbones (0.7734)",
+      "short": "Impr. 1b\nfine-tuning"
+    },
+    "m5_imp2_reg": {
+      "label": "Swin-T + full recipe",
+      "milestone": "M5",
+      "runs": [
+        "m5_reg_swin_t"
+      ],
+      "tta": 1,
+      "reason": "highest val acc among regularised-recipe runs (0.7734, NLL 0.762)",
+      "short": "Impr. 2\nregularised"
+    },
+    "m6_final": {
+      "label": "CV ensemble (ConvNeXt-T, 5 models, TTA x8)",
+      "milestone": "M6",
+      "runs": [
+        "m6_cv_convnext_t_f0",
+        "m6_cv_convnext_t_f1",
+        "m6_cv_convnext_t_f2",
+        "m6_cv_convnext_t_f3",
+        "m6_cv_convnext_t_f4"
+      ],
+      "tta": 8,
+      "reason": "highest out-of-fold accuracy among CV configurations (0.7697)",
+      "short": "Final M6\nCV ensemble"
+    }
+  }
+}

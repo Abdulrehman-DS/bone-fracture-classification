@@ -1,0 +1,16 @@
+{
+  "v1 final": {
+    "6 classes (project task)": 0.7696565196158229,
+    "5 classes (oblique + transverse merged)": 0.8440501383688751,
+    "4 classes (oblique + transverse + spiral merged)": 0.8730262086928211,
+    "2 classes (fracture vs healthy)": 0.9703727820283249,
+    "top-2 (6 classes)": 0.8906071951815074
+  },
+  "v2 final": {
+    "6 classes (project task)": 0.8038417711216018,
+    "5 classes (oblique + transverse merged)": 0.8616311248575614,
+    "4 classes (oblique + transverse + spiral merged)": 0.8829562103206903,
+    "2 classes (fracture vs healthy)": 0.966954256877747,
+    "top-2 (6 classes)": 0.8966303109230018
+  }
+}

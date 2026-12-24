@@ -1,0 +1,30 @@
+{
+  "source_radiographs": 4798,
+  "per_split": {
+    "train": 3293,
+    "test": 821,
+    "val": 684
+  },
+  "thresholds": {
+    "0.9": {
+      "val": 1,
+      "test": 26
+    },
+    "0.93": {
+      "val": 0,
+      "test": 17
+    },
+    "0.95": {
+      "val": 0,
+      "test": 7
+    },
+    "0.97": {
+      "val": 0,
+      "test": 2
+    },
+    "0.99": {
+      "val": 0,
+      "test": 0
+    }
+  }
+}

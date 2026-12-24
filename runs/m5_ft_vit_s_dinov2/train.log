@@ -1,0 +1,42 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+<local>\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in <home>\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+<local>\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in <home>\.cache\huggingface\hub\models--timm--vit_small_patch14_dinov2.lvd142m. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+[m5_ft_vit_s_dinov2] vit_small_patch14_dinov2.lvd142m params=21,631,110 trainable=21,631,110 train=5002 val=993
+ep   1 lr 1.00e-05 trL 0.795 trA 0.692 vaL 1.116 vaA 0.5579 vaF1 0.5096 * [11s]
+ep   2 lr 2.00e-05 trL 0.331 trA 0.887 vaL 0.826 vaA 0.7180 vaF1 0.7146 * [20s]
+ep   3 lr 3.00e-05 trL 0.383 trA 0.867 vaL 1.351 vaA 0.6224 vaF1 0.5736  [29s]
+ep   4 lr 4.00e-05 trL 0.403 trA 0.854 vaL 1.177 vaA 0.6244 vaF1 0.6236  [38s]
+ep   5 lr 5.00e-05 trL 0.495 trA 0.831 vaL 1.290 vaA 0.6314 vaF1 0.5994  [46s]
+ep   6 lr 5.00e-05 trL 0.233 trA 0.914 vaL 1.272 vaA 0.6647 vaF1 0.6430  [55s]
+ep   7 lr 5.00e-05 trL 0.233 trA 0.927 vaL 1.371 vaA 0.6254 vaF1 0.6072  [64s]
+ep   8 lr 4.99e-05 trL 0.335 trA 0.868 vaL 1.411 vaA 0.5952 vaF1 0.5861  [72s]
+ep   9 lr 4.99e-05 trL 0.125 trA 0.954 vaL 1.134 vaA 0.6445 vaF1 0.6165  [81s]
+ep  10 lr 4.99e-05 trL 0.085 trA 0.969 vaL 1.208 vaA 0.6636 vaF1 0.6518  [90s]
+ep  11 lr 4.98e-05 trL 0.149 trA 0.944 vaL 1.485 vaA 0.6334 vaF1 0.5804  [99s]
+ep  12 lr 4.97e-05 trL 0.114 trA 0.963 vaL 1.795 vaA 0.6103 vaF1 0.5444  [107s]
+ep  13 lr 4.96e-05 trL 0.101 trA 0.967 vaL 1.353 vaA 0.6324 vaF1 0.5827  [116s]
+ep  14 lr 4.95e-05 trL 0.133 trA 0.955 vaL 1.570 vaA 0.6254 vaF1 0.6017  [125s]
+ep  15 lr 4.94e-05 trL 0.044 trA 0.989 vaL 1.586 vaA 0.6163 vaF1 0.5552  [133s]
+ep  16 lr 4.93e-05 trL 0.134 trA 0.964 vaL 1.857 vaA 0.6052 vaF1 0.5503  [142s]
+ep  17 lr 4.92e-05 trL 0.042 trA 0.987 vaL 1.672 vaA 0.6777 vaF1 0.6442  [151s]
+ep  18 lr 4.90e-05 trL 0.090 trA 0.970 vaL 1.619 vaA 0.6556 vaF1 0.6385  [160s]
+ep  19 lr 4.89e-05 trL 0.083 trA 0.972 vaL 1.966 vaA 0.6193 vaF1 0.6019  [168s]
+ep  20 lr 4.87e-05 trL 0.067 trA 0.978 vaL 1.873 vaA 0.6123 vaF1 0.5891  [177s]
+ep  21 lr 4.85e-05 trL 0.038 trA 0.987 vaL 1.616 vaA 0.6163 vaF1 0.5950  [186s]
+ep  22 lr 4.83e-05 trL 0.043 trA 0.987 vaL 2.003 vaA 0.6727 vaF1 0.6530  [195s]
+ep  23 lr 4.81e-05 trL 0.107 trA 0.961 vaL 1.721 vaA 0.6193 vaF1 0.5874  [203s]
+ep  24 lr 4.79e-05 trL 0.039 trA 0.982 vaL 1.832 vaA 0.6153 vaF1 0.5912  [212s]
+ep  25 lr 4.77e-05 trL 0.065 trA 0.980 vaL 2.055 vaA 0.5851 vaF1 0.5493  [221s]
+ep  26 lr 4.75e-05 trL 0.050 trA 0.985 vaL 2.052 vaA 0.6465 vaF1 0.6163  [230s]
+ep  27 lr 4.72e-05 trL 0.033 trA 0.990 vaL 1.970 vaA 0.6274 vaF1 0.6004  [238s]
+ep  28 lr 4.70e-05 trL 0.062 trA 0.982 vaL 2.131 vaA 0.6536 vaF1 0.6472  [247s]
+ep  29 lr 4.67e-05 trL 0.044 trA 0.990 vaL 1.842 vaA 0.6808 vaF1 0.6537  [256s]
+ep  30 lr 4.64e-05 trL 0.130 trA 0.953 vaL 2.470 vaA 0.5750 vaF1 0.5506  [265s]
+ep  31 lr 4.61e-05 trL 0.057 trA 0.981 vaL 2.567 vaA 0.5982 vaF1 0.5659  [273s]
+ep  32 lr 4.58e-05 trL 0.027 trA 0.988 vaL 2.089 vaA 0.6445 vaF1 0.5981  [282s]
+early stop at epoch 32 (best 2)
+RESULT m5_ft_vit_s_dinov2 {'best_epoch': 2, 'epochs_completed': 32, 'train_seconds': 282.2822012901306, 'val_tta1': {'acc': 0.7180261832829808, 'loss': 0.8258723020553589, 'f1': 0.7145936355816908}, 'val_tta8': {'acc': 0.6938569989929506, 'loss': 0.7713292837142944, 'f1': 0.6969316896324799}}

@@ -1,0 +1,49 @@
+{
+  "method": "confident learning on OOF probabilities (Swin-T + ConvNeXt-T CV, TTA x8)",
+  "thresholds": {
+    "comminuted": 0.7981739555310602,
+    "greenstick": 0.6793176017200953,
+    "oblique": 0.5555201310656818,
+    "spiral": 0.5967795910849322,
+    "transverse": 0.4552268095316928,
+    "no_fracture": 0.8705209081839322
+  },
+  "n_pool": 6143,
+  "n_flagged": 790,
+  "frac_flagged": 0.1286016604265017,
+  "flagged_by_label": {
+    "transverse": 276,
+    "oblique": 209,
+    "greenstick": 144,
+    "comminuted": 90,
+    "spiral": 67,
+    "no_fracture": 4
+  },
+  "flagged_label_to_pred": {
+    "transverse->oblique": 212,
+    "oblique->transverse": 141,
+    "greenstick->transverse": 93,
+    "transverse->greenstick": 54,
+    "oblique->spiral": 44,
+    "comminuted->spiral": 33,
+    "comminuted->oblique": 32,
+    "spiral->oblique": 31,
+    "spiral->comminuted": 26,
+    "greenstick->no_fracture": 25,
+    "oblique->comminuted": 24,
+    "comminuted->transverse": 21,
+    "greenstick->oblique": 15,
+    "greenstick->spiral": 11,
+    "transverse->comminuted": 7,
+    "spiral->greenstick": 7,
+    "spiral->transverse": 3,
+    "comminuted->no_fracture": 3,
+    "transverse->no_fracture": 3,
+    "no_fracture->greenstick": 3,
+    "comminuted->greenstick": 1,
+    "no_fracture->oblique": 1
+  },
+  "n_name_disagrees": 1287,
+  "n_name_disagrees_flagged": 341,
+  "n_groups_flagged": 108
+}

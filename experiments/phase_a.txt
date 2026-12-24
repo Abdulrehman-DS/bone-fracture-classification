@@ -1,0 +1,18 @@
+# Phase A - common settings: 224x224 crops, preprocessing split, checkpoint = best cleaned-validation accuracy,
+# max 150 epochs, early stopping patience 30, seed 42, class-weighted loss, light (preprocessing) augmentation.
+
+# baseline CNN from scratch, original recipe (Adam 1e-3, constant LR)
+--name m4_baseline_cnn --model baseline_cnn --opt adam --lr 1e-3 --wd 0 --sched none --warmup 0 --aug light --class-weights --epochs 150 --patience 30
+
+# Improvement 1a: frozen ImageNet backbone + small head (feature extraction)
+--name m5_frozen_mobilenetv2 --model mobilenetv2_100.ra_in1k --frozen --opt adam --lr 1e-3 --wd 0 --sched none --warmup 0 --aug light --class-weights --epochs 150 --patience 30
+--name m5_frozen_convnext_t --model convnext_tiny.fb_in22k_ft_in1k --frozen --opt adam --lr 1e-3 --wd 0 --sched none --warmup 0 --aug light --class-weights --epochs 150 --patience 30
+
+# Improvement 1b: full fine-tuning of ImageNet backbones (AdamW, warm-up + cosine decay)
+--name m5_ft_mobilenetv2 --model mobilenetv2_100.ra_in1k --opt adamw --lr 3e-4 --wd 0.01 --sched cosine --warmup 5 --aug light --class-weights --epochs 150 --patience 30
+--name m5_ft_resnet50 --model resnet50.a1_in1k --opt adamw --lr 3e-4 --wd 0.01 --sched cosine --warmup 5 --aug light --class-weights --epochs 150 --patience 30
+--name m5_ft_densenet121 --model densenet121.tv_in1k --opt adamw --lr 3e-4 --wd 0.01 --sched cosine --warmup 5 --aug light --class-weights --epochs 150 --patience 30
+--name m5_ft_effv2s --model tf_efficientnetv2_s.in21k_ft_in1k --opt adamw --lr 2e-4 --wd 0.01 --sched cosine --warmup 5 --aug light --class-weights --epochs 150 --patience 30
+--name m5_ft_convnext_t --model convnext_tiny.fb_in22k_ft_in1k --opt adamw --lr 1e-4 --wd 0.05 --sched cosine --warmup 5 --aug light --class-weights --epochs 150 --patience 30
+--name m5_ft_vit_s_dinov2 --model vit_small_patch14_dinov2.lvd142m --opt adamw --lr 5e-5 --wd 0.05 --sched cosine --warmup 5 --aug light --class-weights --epochs 150 --patience 30
+--name m5_ft_swin_t --model swin_tiny_patch4_window7_224.ms_in22k_ft_in1k --opt adamw --lr 1e-4 --wd 0.05 --sched cosine --warmup 5 --aug light --class-weights --epochs 150 --patience 30

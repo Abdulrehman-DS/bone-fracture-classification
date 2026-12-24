@@ -1,0 +1,7 @@
+features,roc_auc
+All five together,0.740 ± 0.014
+side,0.701
+scale,0.702
+crop_mean,0.567
+crop_std,0.527
+bright_frac,0.540

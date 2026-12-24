@@ -1,0 +1,12 @@
+START m5_reg_swin_t
+END m5_reg_swin_t {   "best_epoch": 31,   "epochs_completed": 71,   "train_seconds": 944.3467512130737,   "val_tta1": {     "acc": 0.7734138972809668,     "loss": 0.762022078037262,     "f1": 0.7630993098939342   },   "val_tta8": {     "acc": 0.7673716012084593,     "loss": 0.735552966594696,     "f1": 0.7554316155868932   } }
+START m5_reg_convnext_t_320
+END m5_reg_convnext_t_320 {   "best_epoch": 32,   "epochs_completed": 72,   "train_seconds": 1512.1179502010345,   "val_tta1": {     "acc": 0.7643504531722054,     "loss": 0.7613325119018555,     "f1": 0.7658208668114658   },   "val_tta8": {     "acc": 0.7472306143001007,     "loss": 0.7437254786491394,     "f1": 0.7478647022014209   } }
+START m5_reg_convnext_t_clahe
+END m5_reg_convnext_t_clahe {   "best_epoch": 27,   "epochs_completed": 67,   "train_seconds": 773.1873021125793,   "val_tta1": {     "acc": 0.7492447129909365,     "loss": 0.7651113867759705,     "f1": 0.7447864492330302   },   "val_tta8": {     "acc": 0.7482376636455186,     "loss": 0.7114083170890808,     "f1": 0.742986023829871   } }
+START m5_reg_convnext_t_cleantrain
+END m5_reg_convnext_t_cleantrain {   "best_epoch": 13,   "epochs_completed": 53,   "train_seconds": 520.4461934566498,   "val_tta1": {     "acc": 0.75730110775428,     "loss": 0.7597223520278931,     "f1": 0.7476390250121079   },   "val_tta8": {     "acc": 0.7784491440080564,     "loss": 0.7351400256156921,     "f1": 0.7683595723598003   } }
+START m5_reg_densenet121
+END m5_reg_densenet121 {   "best_epoch": 20,   "epochs_completed": 60,   "train_seconds": 1048.9847106933594,   "val_tta1": {     "acc": 0.7371601208459214,     "loss": 0.7800765037536621,     "f1": 0.7312677033469557   },   "val_tta8": {     "acc": 0.7260825780463243,     "loss": 0.769588053226471,     "f1": 0.718876533794413   } }
+START m5_reg_vit_s_dinov2
+END m5_reg_vit_s_dinov2 {   "best_epoch": 8,   "epochs_completed": 48,   "train_seconds": 489.15939116477966,   "val_tta1": {     "acc": 0.7512588116817724,     "loss": 0.7786926031112671,     "f1": 0.7530887183877967   },   "val_tta8": {     "acc": 0.7633434038267876,     "loss": 0.7754770517349243,     "f1": 0.7686398390030762   } }

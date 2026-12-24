@@ -1,0 +1,6 @@
+START m5_aug_convnext_t
+END m5_aug_convnext_t {   "best_epoch": 3,   "epochs_completed": 43,   "train_seconds": 459.99931502342224,   "val_tta1": {     "acc": 0.7633434038267876,     "loss": 0.7004502415657043,     "f1": 0.7485059928763463   },   "val_tta8": {     "acc": 0.7653575025176234,     "loss": 0.6600250601768494,     "f1": 0.7503937619693201   } }
+START m5_reg_convnext_t
+END m5_reg_convnext_t {   "best_epoch": 18,   "epochs_completed": 58,   "train_seconds": 838.9986310005188,   "val_tta1": {     "acc": 0.7482376636455186,     "loss": 0.7817509770393372,     "f1": 0.7483121762181626   },   "val_tta8": {     "acc": 0.7583081570996979,     "loss": 0.7462956309318542,     "f1": 0.756225663234687   } }
+START m5_reg_effv2s
+END m5_reg_effv2s {   "best_epoch": 20,   "epochs_completed": 60,   "train_seconds": 2426.4764244556427,   "val_tta1": {     "acc": 0.7170191339375629,     "loss": 0.8706069588661194,     "f1": 0.7037611816458457   },   "val_tta8": {     "acc": 0.7230614300100705,     "loss": 0.8270583152770996,     "f1": 0.7127107931285422   } }

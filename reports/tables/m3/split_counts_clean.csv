@@ -1,0 +1,8 @@
+cls,train,val,test,total
+comminuted,1012,161,209,1382
+greenstick,805,231,160,1196
+oblique,830,212,138,1180
+spiral,723,96,124,943
+transverse,826,131,169,1126
+no_fracture,806,162,155,1123
+Total,5002,993,955,6950
